@@ -83,6 +83,9 @@
   .feature h3 { margin: 0 0 6px; font-size: 18px; }
   .feature p { margin: 0; color: var(--muted); font-size: 15.5px; }
 
+  video.walk { width: 100%; border-radius: 14px; border: 1px solid var(--line); box-shadow: var(--shadow); background: #0F2A4A; }
+  .chapters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .chapters span { font-size: 14px; color: var(--muted); border: 1px solid var(--line); background: var(--card); border-radius: 99px; padding: 5px 12px; }
   .diagram { background: #fff; border-radius: var(--radius); border: 1px solid var(--line); padding: 10px; box-shadow: var(--shadow); }
   .steps { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 36px; }
   .steps ol { margin: 0; padding-left: 22px; } .steps li { margin-bottom: 10px; color: var(--muted); } .steps li b { color: var(--ink); }
@@ -155,6 +158,7 @@
     <nav>
       <a href="#features">Features</a>
       <a href="#how">How it works</a>
+      <a href="#walkthrough">Walkthrough</a>
       <a href="#tour">Tour</a>
       <a href="#privacy">Privacy</a>
     </nav>
@@ -254,6 +258,24 @@
           <li><b>Open</b> any cited source with one click to check it.</li>
         </ol>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="walkthrough" style="padding-top:0">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="kicker">Full walkthrough · 2:42</p>
+      <h2>From first launch to answers, in under three minutes</h2>
+      <p class="sub">Setup, choosing folders, adding a key, indexing, asking questions, finding photos and scans, live updates, history, settings and dark mode.</p>
+    </div>
+    <div class="reveal">
+      <video class="walk" src="assets/smriti-walkthrough.mp4" poster="assets/walkthrough-poster.jpg" controls preload="none" playsinline aria-label="Smriti full walkthrough video"></video>
+    </div>
+    <div class="chapters reveal">
+      <span>1 · First launch</span><span>2 · Choose folders</span><span>3 · Add a Gemini key</span><span>4 · Indexing</span>
+      <span>5 · Ask in plain language</span><span>6 · Answers from Excel</span><span>7 · Find files in photos</span><span>8 · Scanned documents</span>
+      <span>9 · Live updates</span><span>10 · History</span><span>11 · Settings</span><span>12 · Dark mode</span><span>13 · About</span>
     </div>
   </div>
 </section>

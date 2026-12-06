@@ -14,7 +14,7 @@
   <a href="https://sunny-max-automation.github.io/smriti-download/"><b>Website</b></a> ·
   <a href="https://github.com/sunny-max-automation/smriti-download/releases/latest"><b>Download</b></a> ·
   <a href="docs/Smriti-Product-Overview.pdf"><b>Product overview (PDF)</b></a> ·
-  <a href="https://sunny-max-automation.github.io/smriti-download/assets/smriti-demo.mp4"><b>Demo video</b></a>
+  <a href="https://sunny-max-automation.github.io/smriti-download/#walkthrough"><b>Full walkthrough video (2:42)</b></a>
 </p>
 
 <p align="center">
@@ -39,6 +39,14 @@ Windows and Finder search match exact words. Real questions use different words 
 | *how do we cancel the hotel contract* | Nothing: the contract says "termination", never "cancel" | **30 days' written notice, plus a 10% cancellation fee** [1] *Bluewater Hotels - Services Agreement.docx* |
 | *which invoices are overdue and how much is outstanding?* | A list of every file with "invoice" in its name | **INV-2026-047 and INV-2026-053, $16,500 in total**, read from *Invoices 2026.xlsx* |
 | *receipt for printer ink* | Nothing: the receipt is a photo | **Receipt - Office Supplies.png**, found by reading the photo with OCR |
+
+## Full walkthrough
+
+<p align="center">
+  <a href="https://sunny-max-automation.github.io/smriti-download/#walkthrough"><img src="docs/assets/walkthrough-thumb.jpg" width="760" alt="Play the full walkthrough video"></a>
+</p>
+
+From first launch to answers in 2:42: guided setup, choosing folders, adding a Gemini key, indexing, asking questions, answers from Excel, finding photos and scanned documents, live updates when a new file is saved, conversation history, settings, dark mode. ([Download the MP4](https://sunny-max-automation.github.io/smriti-download/assets/smriti-walkthrough.mp4))
 
 ## Features
 
